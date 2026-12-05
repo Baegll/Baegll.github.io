@@ -35,7 +35,10 @@
   },
   "site": {
     "name": "Natalie Johanek",
-    "title": "Natalie Johanek — SDE2",
+    "title": "Natalie Johanek — Senior Forward Deployed Engineer",
+    "role": "Senior Forward Deployed Engineer",
+    "employer": "Galatiq",
+    "bio": "At Amazon, I built low-latency APIs and designed data pipelines for last-mile delivery. I care deeply about developer tooling and system observability.",
     "blogTitle": "Natalie's Blog",
     "baseUrl": "baegll.github.io",
     "github": "https://github.com/Baegll",

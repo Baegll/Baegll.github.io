@@ -1,4 +1,5 @@
 ---
+import { site } from "../../design-tokens.json"
 interface Props { number: string }
 const { number } = Astro.props
 ---
@@ -6,7 +7,7 @@ const { number } = Astro.props
   <span class="section-index">{number} / A little context</span>
   <h2 id="about-title">A bit about me.</h2>
   <div>
-    <p>I'm an SDE2 at Amazon working on distributed systems for last-mile delivery. I build low-latency APIs under strict SLAs, architect data pipelines, and care deeply about developer tooling and system observability.</p>
+    <p>I'm a {site.role} at {site.employer}. {site.bio}</p>
     <p>Outside of work, I coach competitive fencing, run tournament operations, and write about software. I studied Computer Science at the University of North Texas with a minor in Mathematics.</p>
   </div>
 </section>

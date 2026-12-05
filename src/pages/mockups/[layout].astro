@@ -4,6 +4,7 @@ import ThemeHead from "../../components/ThemeHead.astro"
 import ThemeIcons from "../../components/ThemeIcons.astro"
 import MockupAbout from "../../components/MockupAbout.astro"
 import ProjectTitleGraphic from "../../components/ProjectTitleGraphic.astro"
+import { site } from "../../../design-tokens.json"
 export function getStaticPaths() {
   return ["editorial", "field-notes", "studio"].map(layout => ({ params: { layout } }))
 }
@@ -34,10 +35,10 @@ const posts = allFiles.filter(file => file.slug !== "index").sort((a, b) => (b.d
       </header>
       <main id="main" tabindex="-1">
         <section class="cover" aria-labelledby="name">
-          <div class="cover-kicker"><span>SDE2 · Amazon</span><span>Austin, United States</span></div>
+          <div class="cover-kicker"><span>{site.role} · {site.employer}</span><span>Austin, United States</span></div>
           <h1 id="name">Natalie <span>Johanek<span class="name-dot">.</span></span></h1>
           <figure class="portrait"><img src="/assets/headshot.jpg" width="640" height="800" alt="Natalie Johanek" /><figcaption>Engineer. Writer. Fencing coach.</figcaption><span class="photo-index" aria-hidden="true">Fig. 01</span></figure>
-          <div class="cover-copy"><p class="lede">Building distributed systems at Amazon.</p><p>Focused on low-latency APIs, developer tooling, and system observability.</p><a class="primary-link" href="#work">View Work <span aria-hidden="true">↗</span></a></div>
+          <div class="cover-copy"><p class="lede">Building software at {site.employer}.</p><p>Interested in low-latency APIs, developer tooling, and system observability.</p><a class="primary-link" href="#work">View Work <span aria-hidden="true">↗</span></a></div>
           <div class="cover-margin" aria-hidden="true">Engineering / Writing / Fencing</div>
         </section>
         {isSidebar && <MockupAbout number="01" />}

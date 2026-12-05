@@ -1,17 +1,18 @@
 ---
 import Portfolio from "../layouts/Portfolio.astro"
 import WritingList from "../components/WritingList.astro"
+import { site } from "../../design-tokens.json"
 ---
 
 <Portfolio
-  title="Natalie Johanek - SDE2"
-  description="Natalie Johanek - SDE2 building distributed systems. Focused on low-latency APIs, developer tooling, and system observability."
+  title={site.title}
+  description={`${site.name}, ${site.role} at ${site.employer}. Background in distributed systems, developer tooling, and observability.`}
 >
   <div class="home-section">
     <div class="hero">
       <div>
         <div style="margin-bottom:32px">
-          <span class="hero-role">SDE2</span>
+          <span class="hero-role">{site.role}</span>
         </div>
         <h1 class="hero-name">
           Natalie<br>
@@ -21,7 +22,7 @@ import WritingList from "../components/WritingList.astro"
       <div class="hero-right">
         <img src="/assets/headshot.jpg" alt="Natalie Johanek" class="hero-photo" width="640" height="800">
         <p class="hero-desc">
-          Building distributed systems at Amazon. Focused on low-latency APIs, developer tooling, and system observability.
+          At {site.employer}. Interested in low-latency APIs, developer tooling, and system observability.
         </p>
         <div style="display:flex;gap:12px;flex-wrap:wrap">
           <a href="/projects/" class="cta-btn" style="margin-top:0;padding:10px 20px;font-size:13px">
@@ -36,7 +37,7 @@ import WritingList from "../components/WritingList.astro"
     <div class="info-grid">
       <div class="info-cell">
         <div class="info-label">Current role</div>
-        <div class="info-value">SDE2 - Amazon</div>
+        <div class="info-value">{site.role} at {site.employer}</div>
       </div>
       <div class="info-cell">
         <div class="info-label">Location</div>
@@ -67,7 +68,7 @@ import WritingList from "../components/WritingList.astro"
         <p class="about-label">About</p>
         <h2 class="about-heading">A bit about me.</h2>
         <p class="about-body" style="margin-bottom:16px">
-          I'm an SDE2 at Amazon working on distributed systems for last-mile delivery. I build low-latency APIs under strict SLAs, architect data pipelines, and care deeply about developer tooling and system observability.
+          I'm a {site.role} at {site.employer}. {site.bio}
         </p>
         <p class="about-body">
           Outside of work, I coach competitive fencing, run tournament operations, and write about software. I studied Computer Science at the University of North Texas with a minor in Mathematics.
@@ -77,11 +78,11 @@ import WritingList from "../components/WritingList.astro"
         <div style="padding-top:40px">
           <div class="fact-row">
             <span class="fact-label">Employer</span>
-            <span class="fact-value">Amazon</span>
+            <span class="fact-value">{site.employer}</span>
           </div>
           <div class="fact-row">
             <span class="fact-label">Role</span>
-            <span class="fact-value">SDE2</span>
+            <span class="fact-value">{site.role}</span>
           </div>
           <div class="fact-row">
             <span class="fact-label">Domain</span>
